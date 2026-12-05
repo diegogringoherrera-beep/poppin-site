@@ -1,11 +1,17 @@
 <!doctype html>
+<!-- Bar names in the phone mock-up are made up. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Poppin: see which bars are busy right now</title>
-  <meta name="description" content="Poppin shows you which bars and clubs are busy right now, with live photos from people who are actually there. Coming soon to the App Store.">
-  <meta name="theme-color" content="#0b0b12">
+  <meta name="description" content="See which bars are busy right now, with live photos from people who are actually there. Coming soon to the App Store.">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,59 +25,88 @@
     </div>
   </nav>
 
-  <header class="hero wrap">
-    <h1>Stop wasting nights at <span>empty bars.</span></h1>
-    <p>Poppin shows you which bars and clubs are busy right now, with live photos from people who are actually there.</p>
-    <a class="badge-soon" href="#" aria-label="Coming soon to the App Store" onclick="return false">
-      <span><small>Coming soon to the</small><strong>App Store</strong></span>
-    </a>
-    <p class="age">For adults of legal drinking age (21+ in the US).</p>
+  <header class="wrap hero">
+    <div>
+      <h1>Stop wasting nights at <em>empty bars.</em></h1>
+      <p class="lead">Poppin shows which bars are busy right now, with live photos from people who are actually there.</p>
+      <div class="cta-row">
+        <span class="pill lime" aria-label="Coming soon to the App Store">Coming soon to the App Store</span>
+        <a class="pill" href="#how">How it works</a>
+      </div>
+      <p class="fine">21+ only. For adults of legal drinking age.</p>
+    </div>
+
+    <div class="phone" role="img" aria-label="The Poppin Explore screen: bars near you with live popping levels">
+      <div class="top">
+        <div><div class="wordmark">Poppin</div><div class="sub">Spokane · 3 spots poppin</div></div>
+        <div class="seg"><span>Map</span><span class="on">List</span></div>
+      </div>
+      <div class="hot"><div class="label"><b>Velvet Hour</b><small>Poppin</small></div></div>
+      <div class="rows">
+        <div class="row"><div class="name"><b>The Copper Room</b><small>Pub · 0.2 mi</small></div><span class="meter"><span class="bars l4"><i></i><i></i><i></i><i></i></span><small>Poppin</small></span></div>
+        <div class="row"><div class="name"><b>Juniper Social</b><small>Lounge · 0.4 mi</small></div><span class="meter"><span class="bars l3"><i></i><i></i><i></i><i></i></span><small>Busy</small></span></div>
+        <div class="row"><div class="name"><b>Lantern Bar</b><small>Bar · 0.6 mi</small></div><span class="meter"><span class="bars l2"><i></i><i></i><i></i><i></i></span><small>Lively</small></span></div>
+        <div class="row"><div class="name"><b>Pine &amp; Proof</b><small>Bar · 0.7 mi</small></div><span class="meter"><span class="bars l1"><i></i><i></i><i></i><i></i></span><small>Warming up</small></span></div>
+        <div class="row"><div class="name"><b>The Back Booth</b><small>Bar · 0.9 mi</small></div><span class="meter"><span class="bars l0"><i></i><i></i><i></i><i></i></span><small>Quiet</small></span></div>
+      </div>
+    </div>
   </header>
 
-  <!-- Screenshot placeholders: replace each .phone with an <img> of a real screenshot. -->
-  <div class="wrap shots" aria-label="App screenshots (coming soon)">
-    <div class="phone"><div class="emoji">🗺️</div><strong>Live map</strong>Every bar near you with its popping level</div>
-    <div class="phone"><div class="emoji">📸</div><strong>Live photos</strong>Posted from inside the venue, in the last few hours</div>
-    <div class="phone"><div class="emoji">🎁</div><strong>Rewards</strong>Earn points and unlock deals at your bars</div>
-    <div class="phone"><div class="emoji">👥</div><strong>Friends</strong>See which bar your friends are at, if they share it</div>
-  </div>
-
-  <section>
+  <section id="how">
     <div class="wrap">
-      <h2>How it works</h2>
-      <div class="grid steps">
-        <div class="card"><h3>Check the map</h3><p>See how busy every bar and club near you is right now, from 💤 Dead to 🍾 Poppin, based on posts in the last 2 hours.</p></div>
-        <div class="card"><h3>Look before you go</h3><p>Open a venue to see live photos and quick reactions like 🔥 poppin or 🚫 long line, from people who are there.</p></div>
-        <div class="card"><h3>Post when you're out</h3><p>Snap a photo in the app when you're inside a venue. Posts are location-verified, leave the venue page after 4 hours, and stay on your profile.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2>Why Poppin</h2>
+      <p class="eyebrow">How it works</p>
+      <h2>Look before you go.</h2>
       <div class="grid">
-        <div class="card"><div class="emoji">📍</div><h3>Actually live</h3><p>You can only post a photo taken in the app, within about 250 feet of the venue. No old pics, no camera-roll uploads.</p></div>
-        <div class="card"><div class="emoji">🏆</div><h3>Points and tiers</h3><p>Earn points for verified posts and move up from Rookie to Legend. Higher tiers unlock better deals.</p></div>
-        <div class="card"><div class="emoji">🍹</div><h3>Deals at the bar</h3><p>Free drinks, skipping the line and discounts from local bars. Show a live code to staff to redeem.</p></div>
-        <div class="card"><div class="emoji">🥇</div><h3>Become a regular</h3><p>Earn badges for coming back to the same bar on 5, 10 and 25 nights, and unlock milestone rewards.</p></div>
-        <div class="card"><div class="emoji">✅</div><h3>Verified Poppers</h3><p>Trusted, active members get a ✅, and their posts count double toward a venue's popping level.</p></div>
-        <div class="card"><div class="emoji">🔒</div><h3>Private by default</h3><p>Sharing your bar with friends is off until you turn it on, and even then friends only see the bar's name, never your exact location.</p></div>
+        <div class="card"><span class="step-n">1</span><h3>Check the list</h3><p>Every bar near you, ranked by how busy it is right now. Based on posts from the last 2 hours.</p></div>
+        <div class="card"><span class="step-n">2</span><h3>See it live</h3><p>Open a bar for fresh photos and quick reactions like 🔥 or 🚫 long line, from people inside.</p></div>
+        <div class="card"><span class="step-n">3</span><h3>Post when you're out</h3><p>Snap a photo in the app at the bar. It's location-verified, lives on the bar's page for 4 hours and on your profile after.</p></div>
       </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
+      <p class="eyebrow">The heat meter</p>
+      <h2>From Quiet to Poppin.</h2>
+      <div class="scale">
+        <div class="card"><span class="meter"><span class="bars l0"><i></i><i></i><i></i><i></i></span><small>Quiet</small></span><p>Nobody's posted. Yet.</p></div>
+        <div class="card"><span class="meter"><span class="bars l1"><i></i><i></i><i></i><i></i></span><small>Warming up</small></span><p>A few people in.</p></div>
+        <div class="card"><span class="meter"><span class="bars l2"><i></i><i></i><i></i><i></i></span><small>Lively</small></span><p>Good crowd.</p></div>
+        <div class="card"><span class="meter"><span class="bars l3"><i></i><i></i><i></i><i></i></span><small>Busy</small></span><p>Packed. Expect a wait.</p></div>
+        <div class="card"><span class="meter"><span class="bars l4"><i></i><i></i><i></i><i></i></span><small>Poppin</small></span><p>The place to be.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Why Poppin</p>
+      <h2>Real crowds. Real rewards.</h2>
+      <div class="grid">
+        <div class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><h3>Actually live</h3><p>Posts are taken in the app, within about 250 feet of the bar. No old pics, no camera roll.</p></div>
+        <div class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><h3>Deals at the bar</h3><p>Free drinks, skip the line, discounts. Show a live code to staff and you’re in.</p></div>
+        <div class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg><h3>Become a regular</h3><p>Bronze, silver and gold badges for 5, 10 and 25 nights at the same bar.</p></div>
+        <div class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg><h3>Points and streaks</h3><p>Earn points for every post, keep a weekly streak, climb from Rookie to Legend.</p></div>
+        <div class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><h3>Friends, out tonight</h3><p>Follow each other to be friends. See who’s out and where they’re headed.</p></div>
+        <div class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><h3>Private when you want</h3><p>Bar sharing is off until you turn it on. Go private and only approved followers see your posts.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">For bars</p>
       <h2>Own a bar or club?</h2>
-      <p style="color:var(--muted);max-width:640px;margin:0">List deals for your regulars and see when your venue is poppin. Email us at <a href="mailto:diego.gringoherrera@gmail.com">diego.gringoherrera@gmail.com</a> to get set up.</p>
+      <p style="color:var(--muted);max-width:600px;margin:0 0 24px">Reward your regulars with deals and milestone perks, and see when your place is poppin.</p>
+      <a class="pill" href="mailto:diego.gringoherrera@gmail.com">Get set up</a>
     </div>
   </section>
 
   <footer>
     <div class="wrap">
-      <span>© 2026 Poppin · Please drink responsibly. Never drink and drive.</span>
-      <span><a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:diego.gringoherrera@gmail.com">diego.gringoherrera@gmail.com</a></span>
+      <a class="logo" href="./">Poppin</a>
+      <span>Drink responsibly. Never drink and drive.</span>
+      <span><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:diego.gringoherrera@gmail.com">Contact</a> · © 2026</span>
     </div>
   </footer>
 </body>
